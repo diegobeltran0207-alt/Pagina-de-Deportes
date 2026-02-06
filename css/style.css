@@ -10,7 +10,7 @@ body{
     background-color: #f4f4f4;
 }
 header{
-    background: linear-gradient(135deg,#667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg,#001aff 0%, #14027b 100%);
     color: white;
     padding: 2 rem 0;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
@@ -40,4 +40,57 @@ nav a{
 }
 nav a:hover{
     opacity: 0.7;
+}
+section{
+    
+    text-align: center;
+    height: 30rem;
+    background: linear-gradient(135deg,#001056 0%, #2f00ff 100%);
+    color: white;
+    padding: 2 rem 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+}
+.title-inicio{
+    font-size: 3rem;
+    font-weight: bold;
+}
+.info-inicio{
+    margin: 3rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+div.exp-dep a{
+    display: block;
+    width: 250px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 800;
+    border-radius: 5px;
+    margin: 80px 930px;
+    padding: 5px 7px;
+    text-decoration: none;
+    color: white;
+    background-color: rgb(6, 1, 68);
+}
+.inicio::before, .inicio::after{
+    content: "";
+    position: absolute;
+    background-color: #001aff;
+    border-radius: 50%;
+    z-index: 1;
+}
+.inicio::before{
+    margin: 330px 10px;
+    width: 250px;
+    background: linear-gradient(135deg,#001056 0%, #2f00ff 100%);
+    height: 250px;
+    top: -200px;
+    left: -100px;
+}
+.inicio::after{
+    margin: 750px 500px;
+    width: 350px;
+    height: 350px;
+    background: linear-gradient(135deg, #2f00ff 0%,#001056 100%);
+    bottom: -250px;
+    right: -150;
 }
